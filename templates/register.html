@@ -17,10 +17,14 @@
             <li><a href="/register">Register</a></li>
         </ul>
     </nav>
-    <div class="h
+    <div class="hero">
         <h1>Create Your BuddyPath Account</h1>
 
-        <p>Start your journey toward your dream career.</p>
+        <p>Start your journey towards your dream career.</p>
+
+        {% if message %}
+            <p class="message">{{ message }}</p>
+        {% endif %}
 
         <form method="POST">
 

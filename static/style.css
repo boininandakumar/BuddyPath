@@ -1,4 +1,4 @@
-{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -62,4 +62,51 @@ nav ul li a:hover{
 }
 .hero button:hover{
     background-color: #084298;
+}
+
+.hero from {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin-top: 30px;
+    
+}
+
+.hero form input{
+    padding: 14px 16px;
+    width: 320px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    outine: none;
+}
+
+.hero from input:focus{
+    border-color: #0d6efd;
+}
+
+.hero form button{
+    padding: 14px 35px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 8px;
+    background-color: #0d6efd;
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.hero form button:hover{
+    background-color: #084298;
+}
+
+.message {
+    margin:20px auto;
+    padding: 12px 20px;
+    width: 320px;
+    border-radius: 8px;
+    background-color: #e8f5e9;
+    color: #2e7d32;
+    font-weight: bold;
 }
